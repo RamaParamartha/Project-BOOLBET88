@@ -3,6 +3,8 @@
 > **Aplikasi Desktop Java OOP + Swing (Pure-Coded GUI) + MySQL (JDBC)**  
 > Tugas Akhir Mata Kuliah Pemrograman Berorientasi Objek (PBO)
 
+![Poster BOOLBET88](boolbet88.jpg)
+
 ---
 
 ## 1. Filosofi & Gambaran Umum
