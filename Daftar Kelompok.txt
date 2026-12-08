@@ -1,0 +1,66 @@
+---------------------------------------------
+DAFTAR NAMA KELOMPOK
+KELAS [BA254]
+MATAKULIAH [PEMROGRAMAN BERORIENTASI OBJEK]
+---------------------------------------------
+
+NAMA KELOMPOK : [BOOLBET88]
+-----------------
+Anggota 1
+-----------------
+NIM     : 250040004
+NAMA    : -
+JABATAN : Ketua
+TUGAS   : Analisa
+
+-----------------
+Anggota 2
+-----------------
+NIM     : 250040002
+NAMA    : -
+JABATAN : Anggota
+TUGAS   : Program
+
+-----------------
+Anggota 3
+-----------------
+NIM     : 250040016
+NAMA    : -
+JABATAN : Anggota
+TUGAS   : Dokumentasi
+
+-----------------
+Anggota 4
+-----------------
+NIM     : 250040015
+NAMA    : -
+JABATAN : Anggota 
+TUGAS   : Database 
+
+
+-----------------------------------------------
+DESKRIPSI PROJECT
+-----------------------------------------------
+Project BOOLBET88 mengambil inspirasi nama dari maraknya fenomena situs judi online yang beredar di kalangan generasi muda. Nama BOOLBET88 berasal dari gabungan dua kata, yaitu BOOL dan BET, di mana BOOL merujuk pada Boolean (tipe data logika true dan false pada bahasa pemrograman Java) dan BET yang berarti bertaruh atau berjudi. Jika digabungkan, nama BOOLBET88 merepresentasikan bahwa dalam perjudian pada akhirnya hanya ada dua kemungkinan hasil (outcome) yang akan terjadi, yaitu menang (true) atau kalah (false).
+
+Project ini merupakan aplikasi CRUD (Create, Read, Update, Delete) bertema simulasi situs judi online yang dibangun menggunakan bahasa pemrograman Java (GUI) dan terintegrasi dengan database MySQL. Aplikasi ini dirancang dari sudut pandang Admin Database, dengan alur kerja di mana admin melakukan login, masuk ke menu utama, lalu mengelola seluruh Master Data yang meliputi data Player, Game, dan Transaksi melalui antarmuka grafis (GUI).
+
+Dalam pengembangannya, aplikasi ini menerapkan konsep Pemrograman Berorientasi Objek (OOP) yang meliputi Object, Encapsulation, Inheritance, Abstraction, Polymorphism, Interface, dan Error Handling. Konsep Inheritance diterapkan melalui class Admin dan Player yang mewarisi (extends) class Person, serta class SlotGame dan TableGame yang mewarisi (extends) class Game. Selanjutnya, interface Crud diimplementasikan (implements) oleh class Player, Game, dan Transaction, sedangkan Error Handling ditangani menggunakan custom exception buatan sendiri bernama DataException yang dipadukan dengan blok try-catch.
+-----------------------------------------------
+DAFTAR NAMA CLASS
+-----------------------------------------------
+1. class Person (Parent Class)
+2. class Admin (Child Class)
+3. class Player (Child Class)
+4. class Game (Parent Class)
+5. class SlotGame (Child Class)
+6. class TableGame (Child Class)
+7. class Transaction
+8. interface Crud
+9. class Koneksi
+10. class DataException (Custom Exception)
+11. class LoginForm (GUI)
+12. class MainMenu (GUI)
+13. class PlayerForm (GUI)
+14. class GameForm (GUI)
+15. class TransactionForm (GUI)
